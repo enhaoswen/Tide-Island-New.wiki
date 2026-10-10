@@ -1,7 +1,7 @@
 ### Tide Island Wiki
 
 - [Home](Home)
-- [Features](Feature)
+- [Features](Features)
 - [Architecture](Architecture)
 - [Configuration](Configuration)
 - [API Reference](API-Reference)
