@@ -3,9 +3,9 @@ Tide Island is still in early development, and most features have not yet been i
 Here are some features we plan to add:
 
 ### Island Modes
-- **Clock Mode** — Display the current time.
-- **Lyrics Mode** — Display synchronized song lyrics.
-- **Custom Mode** — Display user-defined information.
+- Clock Mode
+- Lyrics Mode
+- Custom Mode
 
 ### Widgets & Utilities
 - Music Player
