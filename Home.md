@@ -25,3 +25,4 @@ Tide Island is written primarily in modern C++ and uses OpenGL for rendering, Wa
 
 The new architecture gives us more direct control over rendering, animations, memory usage, and resource management.
 
+### Document
