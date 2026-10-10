@@ -1,3 +1,5 @@
+# Planned Features
+
 Tide Island is still in early development, and most features have not yet been implemented.
 
 Here are some features we plan to add:
